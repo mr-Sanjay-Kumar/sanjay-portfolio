@@ -110,7 +110,7 @@ function Hero() {
       <div className="relative z-10">
         <Reveal><p className="text-lg text-[#475569]">Hello, I'm</p></Reveal>
         <Reveal delay={.1}><h1 className="mt-1 text-5xl font-extrabold leading-tight sm:text-6xl text-[#0F172A]">Sanjay Kumar S</h1></Reveal>
-        <Reveal delay={.2}><p className="mt-3 text-xl font-semibold h-8 sm:text-2xl"><Typewriter words={['Full Stack Developer','React Developer','Problem Solver','Software Engineer','Tech Enthusiast']} /></p></Reveal>
+        <Reveal delay={.2}><p className="mt-3 text-xl font-semibold h-8 sm:text-2xl"><Typewriter words={['Full Stack Developer','Problem Solver','Software Engineer','Tech Enthusiast']} /></p></Reveal>
         <Reveal delay={.3}><p className="mt-4 font-medium text-[#0F172A]">Third-Year Computer Science and Engineering Student</p>
           <p className="text-sm text-[#475569]">Full Stack Developer | Problem Solver | Tech Enthusiast</p></Reveal>
         <Reveal delay={.4}><p className="mt-4 max-w-lg text-[#475569]">Passionate about building scalable web applications, intelligent software solutions, and impactful digital products using modern technologies.</p></Reveal>
